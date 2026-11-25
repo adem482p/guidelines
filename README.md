@@ -10,7 +10,7 @@ Why: to reduce the surface area of bug investigation down to the specifc point o
 
 On deviation from the happy path:
 - Code shouldn't adapt
-- Code shouldn't proactively fix encountered issues
+- Code shouldn't proactively fix or workaround the encountered issues
 - Code should report the encountered issue alongside a recommened solution
 - Code may provide tools the user can utilize to fix issues
 
