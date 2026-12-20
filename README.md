@@ -20,7 +20,7 @@ Example:
 Error: No PID file but socket exists and ping fails. use --force-cleanup to remove stale socket file
 ```
 
-# Issues are symptoms until proven trivial
+# Issues are symptoms of deeper problems until proven trivial
 
 - Treat issues as symptoms of deeper system problems until proven otherwise.
 - Investigate root causes instead of adding patches that accumulate conditions and state.
@@ -28,6 +28,11 @@ Error: No PID file but socket exists and ping fails. use --force-cleanup to remo
 
 An issue may expose a flaw in the larger system. Adding conditions to handle it is an easy first response, but those conditions patch the symptom rather than address the cause. As they accumulate, more state is added to track and manage the patches. Investigate the root cause and redesign the system so the correct behavior follows naturally.
 
+# Don't guard what shouldn't be exposed
+
+instead of making the API available and guarding against incorrect use. don't even expose API that can be used incorrectly.
+
+in cases of phase transitions, generate for each phase the object through which the API is available.
 
 # Reduce state
 
